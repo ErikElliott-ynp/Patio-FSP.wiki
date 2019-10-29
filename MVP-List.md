@@ -10,5 +10,5 @@ Facebook-clone, a Facebook clone, is a social media application which allows use
        * Users must be logged in to use certain features like commenting and friending users.
 
 ### 4. Profiles
-       * Users have profiles filled with their information
+       * Users have profiles filled with their information and photo
        * Users profiles have walls of their posts and friends posts there
