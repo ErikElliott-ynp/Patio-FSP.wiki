@@ -1,6 +1,6 @@
 {
   entities: {
-    Posts: {
+    posts: {
       1: {
         id: 1,
         body: "Best Time Ever in the Barbados!!",
@@ -9,56 +9,76 @@
       },
       2: {
         id: 2,
-        body: "Happy Birthday!",
+        body: "Happy Birthday, Dear!",
         authorId: 25,
         locationId: 117
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        body: "The World is Flat! I've been saying it for years. Told you!",
+        authorId: 117,
+        locationId: 65
       }
     },
     users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],        
+      65: {
+        id: 65,
+        firstName: "Chris",
+        lastName: "Columbus",
+        sex: "male",
+        dateOfBirth: 05/22/1987,
+        email: "NinaPinta@sail.org"
       },
       117: {
         id: 117,
         firstName: "Erik",
-        lastName: "Elliott,
+        lastName: "Elliott",
         sex: "male",
         dateOfBirth: 09/02/1992,
         email: "eelliott@aa.io"
+      },
+      25: {
+        id: 25,
+        firstName: "Grammy",
+        lastName: "Elliott",
+        sex: "female",
+        dateOfBirth: 11/01/1937,
+        email: "GrammyGrams@hotmail.com"
       }
     },
     comments: {
-      10: {
-        likerId: 11,
-        chirpId: 1,
-      },
-      11: {
-        likerId: 25,
-        chirpId: 1,
-      },
       12: {
-        likerId: 25,
-        chirpId: 3,
+        id: 12,
+        body: "WRONG",
+        authorId: 65,
+        postId: 3
+    }
+      21: {
+        id: 21,
+        body: "Thanks Grams",
+        authorId: 117,
+        postId: 2
+    }
+   },
+   likes: {
+      3: {
+        likeableType: "Post",
+        likeableId: 3,
+        user: 117
+      },
+      7: {
+        likeableType: "Comment",
+        likeableId: 12,
+        user: 65
       }
     },
-   likes: {
-      12: {
-    }
-   }
   },
   ui: {
     loading: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    postForm: ["Posts must have a body!"],
   },
   session: { currentUserId: 117 }
 }
