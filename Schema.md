@@ -5,7 +5,7 @@
 |     `first_name`    |     string    | not null  |
 |      `last_name`      |     string    | not null |
 |      `sex`      |     integer    | not null |
-|      `date_of_birth`      |     integer    | not null |
+|      `date_of_birth`      |     date    | not null |
 |      `email`      |     string    | not null, indexed, unique |
 | `password_digest` |    string     |          not null         |
 |  `session_token`  |     string    | not null, indexed, unique |
