@@ -1,0 +1,64 @@
+{
+  entities: {
+    Posts: {
+      1: {
+        id: 1,
+        body: "Best Time Ever in the Barbados!!",
+        authorId: 117,
+        locationId: 117
+      },
+      2: {
+        id: 2,
+        body: "Happy Birthday!",
+        authorId: 25,
+        locationId: 117
+      },
+      3: {
+        id: 3,
+        body: "bluebirds are more like fruit",
+        authorId: 11,
+      }
+    },
+    users: {
+      11: {
+        id: 11,
+        username: "blue_macaw",
+        authoredChirpIds: [1, 3],        
+      },
+      117: {
+        id: 117,
+        firstName: "Erik",
+        lastName: "Elliott,
+        sex: "male",
+        dateOfBirth: 09/02/1992,
+        email: "eelliott@aa.io"
+      }
+    },
+    comments: {
+      10: {
+        likerId: 11,
+        chirpId: 1,
+      },
+      11: {
+        likerId: 25,
+        chirpId: 1,
+      },
+      12: {
+        likerId: 25,
+        chirpId: 3,
+      }
+    },
+   likes: {
+      12: {
+    }
+   }
+  },
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    chirpForm: ["Chirp body cannot be blank"],
+  },
+  session: { currentUserId: 117 }
+}
