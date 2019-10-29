@@ -2,7 +2,7 @@ Welcome to the Facebook-Clone wiki!
 
 <a href="#">Facebook-Clone Live</a>
 
-* <a href="https://github.com/appacademy/bluebird/wiki/mvp-list">MVP List</a>
+* <a href="https://github.com/ErikElliott-ynp/Facebook-Clone/wiki/MVP-List">MVP List</a>
 * <a href="#">Schema</a>
 * <a href="#">Sample State</a>
 * <a href="#">Schema</a>
