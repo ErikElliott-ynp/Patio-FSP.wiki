@@ -35,24 +35,6 @@ Facebook-clone, a Facebook clone, is a social media application which allows use
        • Users cannot like a post or comment multiple times.
 
 ### Search
-       • Users can search for other users. 
-       ### **BONUS**
-
-### Likes
-       • Users can like posts and comments by themselves and friends.
-       • Users can unlike posts and comments they have already liked.
-       • Users cannot like a post or comment multiple times.
-
-### Search
-       • Users can search for other users
-       ### **BONUS**
-
-### Likes
-       • Users can like posts and comments by themselves and friends.
-       • Users can unlike posts and comments they have already liked.
-       • Users cannot like a post or comment multiple times.
-
-### Search
        • Users can search for other users.
        • User will be redirected to search results.
        • Results will display any other users (besides current user) who's name matches in any way.
