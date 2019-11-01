@@ -5,19 +5,19 @@
         id: 1,
         body: "Best Time Ever in the Barbados!!",
         authorId: 117,
-        locationId: 117
+        profileId: 117
       },
       2: {
         id: 2,
         body: "Happy Birthday, Dear!",
         authorId: 25,
-        locationId: 117
+        profileId: 117
       },
       3: {
         id: 3,
         body: "The World is Flat! I've been saying it for years. Told you!",
         authorId: 117,
-        locationId: 65
+        profileId: 65
       }
     },
     users: {
