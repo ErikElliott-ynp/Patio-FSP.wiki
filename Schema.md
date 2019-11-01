@@ -19,14 +19,14 @@
 | **column name** | **date type** |           **details**           |
 |:---------------:|:-------------:|:-------------------------------:|
 |       `id`      |    integer    |      not null, primary key      |
-|      `body`     |     string    |             not null            |
+|      `body`     |     string    |                         |
 |   `author_id`   |    integer    | not null, indexed, foreign key  |
-|   `location_id`   |    integer    | not null, indexed, foreign key  |
+|   `profile_id`   |    integer    | not null, indexed, foreign key  |
 |   `created_at`  |    datetime   |             not null            |
 |   `updated_at`  |    datetime   |             not null            |
 ######             • `author_id` references `users`
 ######             • index on `author_id`
-######             • index on `location_id` references `users` referring to timeline or friends wall post 
+######             • index on `profile_id` references `users` referring to timeline or friends wall post 
 
 ## **`Friends`**
 | **column name** | **date type** |           **details**           |
