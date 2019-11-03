@@ -22,3 +22,12 @@
 
 ### `comments`
 * `GET /api/comments` - returns all relevant comments 
+* `POST /api/comments` - creates a comment
+* `PATCH`/api/comments/:id` - updates a comment
+* `DELETE /api/comment/:id` - removes a comment
+
+### `likes`
+* `POST /api/posts/post_:id/likes` - likes a post
+* `DELETE /api/posts/post_:id/likes` - unlikes a post
+* `POST /api/comments/comment_:id/likes` - likes a comment
+* `DELETE /api/comments/comment_:d/likes` - unlikes a comment
