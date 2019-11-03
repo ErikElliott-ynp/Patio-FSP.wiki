@@ -4,9 +4,12 @@
 |        `id`       |    integer    |   not null, primary key   |
 |     `first_name`    |     string    | not null  |
 |      `last_name`      |     string    | not null |
-|      `sex`      |     integer    | not null |
+|      `sex`      |     string    | not null |
 |      `date_of_birth`      |     date    | not null |
 |      `email`      |     string    | not null, indexed, unique |
+|      `work`      |     string    |                |
+|      `education`      |     string    |            |
+|      `about_me`      |     string    |               |
 | `password_digest` |    string     |          not null         |
 |  `session_token`  |     string    | not null, indexed, unique |
 |    `created_at`   |    datetime   |          not null         |
