@@ -1,4 +1,4 @@
-Welcome to Clubhouse, a Facebook-Clone wiki!
+Welcome to The Patio, a Facebook-Clone wiki!
 
 <a href="#">Facebook-Clone Live</a>
 
