@@ -10,7 +10,6 @@ Components are organized as follows:
     - `LoginForm`
     - `SignupForm`
 * `/feed` - User redirected here if logged in and tries to visit login/signup forms
-  + `NewsFeed`
   + `PostForm`
   + `PostIndex`
     - `CommentForm`
