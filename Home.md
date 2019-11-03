@@ -1,4 +1,4 @@
-Welcome to the Facebook-Clone wiki!
+Welcome to Clubhouse, a Facebook-Clone wiki!
 
 <a href="#">Facebook-Clone Live</a>
 
