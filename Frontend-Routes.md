@@ -10,15 +10,20 @@ Components are organized as follows:
     - `LoginForm`
     - `SignupForm`
 * `/feed` - User redirected here if logged in and tries to visit login/signup forms
-  + `PostForm`
-  + `PostIndex`
-    - `CommentForm`
-    - `CommentEditForm`
+  * `FeedComponent`
+    + `PostForm`
+    + `PostIndex`
+      - `CommentForm`
+      - `CommentEditForm`
   + `PostEditForm`
 * `/user/user_:id` - Shows profile with User information, post form, and subsequent comment forms.
-  + `ProfileComponent`
+  + `FeedComponent`
     - `PostForm`
     - `PostIndex` 
       * `CommentForm`
       * `CommentEditForm`
     - `PostEditForm`
+  + `ProfileComponent`
+    - `ProfileInfo`
+    - `PhotoBox`
+    - `FriendIndex`
