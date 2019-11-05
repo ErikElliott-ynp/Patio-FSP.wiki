@@ -11,13 +11,15 @@ The Patio, a Facebook clone, is a social media application which allows users to
 * Users have profiles filled with their information and photo.
 * Users profiles have walls of their posts and friends posts there.
 * Users can see full information on their friends profile, and limited information on others profiles.
+* Users can update their information.
 
 ### 4. Friending (1 Day)
 * Users can add friends.
 * Users can remove friends.
 
 ### 5.Posts (1 Day)
-* Users can make posts to their own feed or a friend's wall.
+* Users can create posts to their own feed or a friend's wall.
+* Users can update their posts
 * Users can delete their posts.
 * Users can delete friends posts on their wall only.
 
@@ -27,7 +29,7 @@ The Patio, a Facebook clone, is a social media application which allows users to
 * Posts will display comments.
 
 ### 7. Comments (1 Day)
-* Users can comment on posts.
+* Users can create comment on posts.
 * Users can delete their own comments.
 
 ### 8. Production README(.5 Day)
