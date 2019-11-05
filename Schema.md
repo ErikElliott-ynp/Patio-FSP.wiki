@@ -1,4 +1,4 @@
-## **`ssers`**
+## **`users`**
 |  **column name**  | **date type** |        **details**        |
 |:-----------------:|:-------------:|:-------------------------:|
 |        `id`       |    integer    |   not null, primary key   |
