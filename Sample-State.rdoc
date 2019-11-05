@@ -25,6 +25,7 @@
         id: 65,
         firstName: "Chris",
         lastName: "Columbus",
+        aboutMe: "I love the Seas"
         sex: "male",
         dateOfBirth: 05/22/1987,
         email: "NinaPinta@sail.org"
@@ -34,6 +35,7 @@
         firstName: "Erik",
         lastName: "Elliott",
         sex: "male",
+        education: "UCSB",
         dateOfBirth: 09/02/1992,
         email: "eelliott@aa.io"
       },
