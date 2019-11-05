@@ -31,7 +31,7 @@
 ######             • index on `author_id`
 ######             • index on `profile_id` references `users` referring to timeline or friends wall post 
 
-## **`Friends`**
+## **`friends`**
 | **column name** | **date type** |           **details**           |
 |:---------------:|:-------------:|:-------------------------------:|
 |       `id`      |    integer    |      not null, primary key      |
