@@ -1,4 +1,4 @@
-## **`Users`**
+## **`ssers`**
 |  **column name**  | **date type** |        **details**        |
 |:-----------------:|:-------------:|:-------------------------:|
 |        `id`       |    integer    |   not null, primary key   |
@@ -18,7 +18,7 @@
 ######       • index on `session_token, unique: true`
 
 
-## **`Posts`**
+## **`posts`**
 | **column name** | **date type** |           **details**           |
 |:---------------:|:-------------:|:-------------------------------:|
 |       `id`      |    integer    |      not null, primary key      |
@@ -44,7 +44,7 @@
 ######             • index on `[:user_id, :friend_id], unique: true`
 
 
-## **`Comments`**
+## **`comments`**
 | **column name** | **date type** |           **details**          |
 |:---------------:|:-------------:|:------------------------------:|
 |       `id`      |    integer    |      not null, primary key     |
@@ -58,9 +58,8 @@
 ######             • index on `post_id`
 ######             • index on `author_id`
 
-## **`BONUS`**
 
-## **`Likes`**
+## **`likes`**
 | **column name** | **date type** |           **details**          |
 |:---------------:|:-------------:|:------------------------------:|
 |       `id`      |    integer    |      not null, primary key     |
