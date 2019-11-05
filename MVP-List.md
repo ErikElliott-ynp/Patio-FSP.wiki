@@ -1,36 +1,36 @@
-Facebook-clone, a Facebook clone, is a social media application which allows users to connect with family and friends to share photos, events, and life experiences!
+The Patio, a Facebook clone, is a social media application which allows users to connect with family and friends to share photos, events, and life experiences!
 
-### 1. Hosting on Heroku
+### 1. Hosting on Heroku(.5 Day)
 
-### 2. Production README
-
-### 3. New Account Creation, Login, and Guest/Demo Login
+### 2. New Account Creation, Login, and Guest/Demo Login(3 days)
 * Users can sign up, sign in, log out.
 * Users can demo login to try site.
 * Users must be logged in to use certain features like commenting and friending users.
 
-### 4. Profiles
+### 3. Profiles (1 Day)
 * Users have profiles filled with their information and photo.
 * Users profiles have walls of their posts and friends posts there.
 * Users can see full information on their friends profile, and limited information on others profiles.
 
-### 5. Friending
+### 4. Friending (1 Day)
 * Users can add friends.
 * Users can remove friends.
 
-### 6.Posts
+### 5.Posts (1 Day)
 * Users can make posts to their own feed or a friend's wall.
 * Users can delete their posts.
 * Users can delete friends posts on their wall only.
 
-### 7. News Feed
+### 6. News Feed (1 Day)
 * On login, users are directed to their news feed.
 * Feed is filled with their posts and their friends posts.
 * Posts will display comments.
 
-### 8. Comments
+### 7. Comments (1 Day)
 * Users can comment on posts.
 * Users can delete their own comments.
+
+### 8. Production README(.5 Day)
 
 ### **BONUS**
 
