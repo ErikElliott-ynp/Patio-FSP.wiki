@@ -79,8 +79,8 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    postForm: ["Posts must have a body!"],
+    session: ["Incorrect username/password combination"],
+    posts: ["Posts must have a body!"]
   },
   session: { currentUserId: 117 }
 }
