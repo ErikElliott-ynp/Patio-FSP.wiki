@@ -1,4 +1,4 @@
-The Patio, a Facebook clone, is a social media application which allows users to connect with family and friends and share the their lives!
+Patio, a Facebook clone, is a social media application which allows users to connect with family and friends and share the their lives!
 
 ### 1. Hosting on Heroku(.5 Day)
 
@@ -12,15 +12,15 @@ The Patio, a Facebook clone, is a social media application which allows users to
 * Feed is filled with their posts and their friends posts.
 * Posts will display comments.
 
-### 4. Friending (1 Day)
-* Users can add friends.
-* Users can remove friends.
-
-### 5.Posts (1 Day)
+### 4.Posts (1 Day)
 * Users can create posts to their own feed or a friend's wall.
 * Users can update their posts
 * Users can delete their posts.
 * Users can delete friends posts on their wall only.
+
+### 5. Friending (1 Day)
+* Users can add friends.
+* Users can remove friends.
 
 ### 6. Profiles (1 Day)
 * Users have profiles filled with their information and photo.
