@@ -1,4 +1,4 @@
-Welcome to The Patio, a Facebook-Clone wiki! The Patio is a social media application which allows users to connect with family and friends to share photos, events, and life experiences!
+Welcome to the Patio, a Facebook-Clone wiki! The Patio is a social media application which allows users to connect with family and friends to share photos, events, and life experiences!
 
 <a href="#">The Patio Live</a>
 
