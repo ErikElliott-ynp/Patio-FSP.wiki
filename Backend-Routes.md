@@ -22,7 +22,6 @@
 * `DELETE /api/posts/:id` - removes a post
 
 ### `comments`
-* `GET /api/comments` - returns all relevant comments 
 * `POST /api/comments` - creates a comment
 * `PATCH`/api/comments/:id` - updates a comment
 * `DELETE /api/comment/:id` - removes a comment
