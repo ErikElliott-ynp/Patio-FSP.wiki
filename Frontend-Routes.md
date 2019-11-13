@@ -1,6 +1,7 @@
 Components are organized as follows:
 * `Root`
   + `App`
+    - `Modal`
     - `NavBar`
     - (Main Components)
 ### Main Components
