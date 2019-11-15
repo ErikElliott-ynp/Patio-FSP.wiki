@@ -5,19 +5,22 @@
         id: 1,
         body: "Best Time Ever in the Barbados!!",
         authorId: 117,
-        profileId: 117
+        profileId: 117,
+        commentIds: []
       },
       2: {
         id: 2,
         body: "Happy Birthday, Dear!",
         authorId: 25,
-        profileId: 117
+        profileId: 117,
+        commentIds: [2, 7]
       },
       3: {
         id: 3,
         body: "The World is Flat! I've been saying it for years. Told you!",
         authorId: 117,
-        profileId: 65
+        profileId: 65,
+        commentIds: [1]
       }
     },
     users: {
@@ -25,7 +28,10 @@
         id: 65,
         firstName: "Chris",
         lastName: "Columbus",
-        aboutMe: "I love the Seas"
+        aboutMe: "I love the Seas", 
+        location: Open Ocean,
+        aboutMe: Always on the move,
+        work: Spain,
         sex: "male",
         dateOfBirth: 05/22/1987,
         email: "NinaPinta@sail.org"
@@ -36,6 +42,9 @@
         lastName: "Elliott",
         sex: "male",
         education: "UCSB",
+        location: null,
+        aboutMe: null,
+        work: NY Times,
         dateOfBirth: 09/02/1992,
         email: "eelliott@aa.io"
       },
@@ -44,6 +53,9 @@
         firstName: "Grammy",
         lastName: "Elliott",
         sex: "female",
+        location: Home,
+        aboutMe: Oldie but a goodie,
+        work: null,
         dateOfBirth: 11/01/1937,
         email: "GrammyGrams@hotmail.com"
       }
@@ -76,7 +88,9 @@
     },
   },
   ui: {
-    loading: true/false
+    loading: true/false,
+    modal: true/false,
+    edit: commentId
   },
   errors: {
     session: ["Incorrect username/password combination"],
