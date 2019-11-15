@@ -1,7 +1,7 @@
 Components are organized as follows:
 * `Root`
   + `App`
-    - `Modal`
+    - `Modal` - for user and post edit
     - `NavBar`
     - (Main Components)
 ### Main Components
@@ -12,14 +12,21 @@ Components are organized as follows:
 * `/feed` - User redirected here if logged in and tries to visit login/signup forms
   * `FeedComponent`
     + `PostForm`
-    + `PostIndex`
+    + `PostFeed`
+      - `CommentList`
       - `CommentForm`
 * `/user/:userId` - Shows profile with User information, post form, and subsequent comment forms.
   + `FeedComponent`
     - `PostForm`
-    - `PostIndex` 
+    - `PostFeed`
+      * `CommentList`
       * `CommentForm`
   + `ProfileComponent`
+    - `ProfileHeader`
     - `ProfileInfo`
-    - `PhotoBox`
-    - `FriendIndex`
+    - `PostForm`
+    - `PostFeed`
+      * `CommentList`
+      * `CommentForm`
+    
+ 
