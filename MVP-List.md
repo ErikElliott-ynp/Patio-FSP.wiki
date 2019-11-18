@@ -2,38 +2,46 @@ Patio, a Facebook clone, is a social media application which allows users to con
 
 ### 1. Hosting on Heroku(.5 Day)
 
-### 2. New Account Creation, Login, and Guest/Demo Login(1 days)
+### 2. New Account Creation, Login, and Guest/Demo Login(3 days)
 * Users can sign up, sign in, log out.
 * Users can demo login to try site.
-* Users must be logged in to use certain features like commenting and friending users.
+* Users must be logged in to use the sites features.
 
-### 3. Dashboard(1 Day)
-* On login, users are directed to their dashboard with saved preferences.
-* Dashboard has 2 options - combination of sites and individual tabs.
+### 3. News Feed (1 Day)
+* On login, users are directed to their news feed.
+* Feed is filled with their posts and their friends posts.
+* Posts will display comments.
 
-### 4. Twitter (1 Day)
-* Users can add a Twitter feed to their dashboard.
-* Allows for switching between main Twitter feed and profile feed.
-* Users can interact with the feed like on the main platform.
-* Users info will persist to the main platform.
-* Users can have preferences which will be persisted on our platform.
+### 4. Posts (1 Day)
+* Users can create posts to their own feed or a friend's wall.
+* Users can update their posts
+* Users can delete their posts.
+* Users can delete friends posts on their wall only.
 
-### 5. Instagram (1 Day)
-* Users can an Instagram feed to their dashboard.
-* Users can interact with the feed and the post like the main platform. 
-* Users like and comment posts which will persist to the main platform.
-* Users preferences will be save.
+### 5. Friending (1 Day)
+* Users can add friends.
+* Users can remove friends.
 
-### 6. Reach Choice Site( Reddit / Spotify )  (1 Day)
-* Reddit feed will be scrollable and clickable.
-* Users can upvote/downvote and comment on post.
-* Spotify NavBar will allows for music playing.
-* Spotify search to find music 
+### 6. Profiles (1 Day)
+* Users have profiles filled with their information and photo.
+* Users profiles have walls of their posts and friends posts there.
+* Users can see full information on their friends profile, and limited information on others profiles.
+* Users can update their information.
 
-### 7. Production README(3 Hours)
+### 7. Comments (1 Day)
+* Users can create comment on posts.
+* Users can delete their own comments.
+
+### 8. Production README(.5 Day)
 
 ### **BONUS**
 
-### Customizable Dashboard Interface
-* Users can resize dashboard components
-* Users dashboard preferences will persist with logins
+### Likes
+* Users can like posts and comments by themselves and friends.
+* Users can unlike posts and comments they have already liked.
+* Users cannot like a post or comment multiple times.
+
+### Search
+* Users can search for other users.
+* User will be redirected to search results.
+* Results will display any other users (besides current user) who's name matches in any way.
