@@ -65,7 +65,7 @@
 |       `id`      |    integer    |      not null, primary key     |
 |      `likeable_type`     |     string    |            not null            |
 |    `likeable_id`    |    integer    | not null, foreign key |
-|   `user`   |    reference    | not null, indexed, foreign key |
+|   `user_id`   |    reference    | not null, indexed, foreign key |
 |   `created_at`  |    datetime   |            not null            |
 |   `updated_at`  |    datetime   |            not null            |
 ######             • `likeable_type` references `posts` or `comments`
