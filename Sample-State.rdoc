@@ -93,8 +93,7 @@
     edit: commentId
   },
   errors: {
-    session: ["Incorrect username/password combination"],
-    posts: ["Posts must have a body!"]
+    session: ["Incorrect username/password combination"]
   },
   session: { currentUserId: 117 }
 }
