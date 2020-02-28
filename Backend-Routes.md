@@ -8,7 +8,7 @@
 * `GET /api/users` - returns user information for displayed posts and comments and for  the search feature 
 * `GET /api/users/:id` - returns user information for profile
 * `POST /api/users` - sign up 
-* `PATCH /api/user/:id` - update user profile info
+* `PATCH /api/users/:id` - update user profile info
 
 ### `session`
 * `POST /api/session` - log in
