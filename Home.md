@@ -1,6 +1,6 @@
-Welcome to the Patio, a Facebook-Clone wiki! The Patio is a social media application which allows users to connect with family and friends to share photos, events, and life experiences!
+Welcome to the Patio, a Facebook-Clone wiki! Patio is a social media application which allows users to connect with family and friends to share photos, events, and life experiences!
 
-<a href="https://patio-fsp.herokuapp.com/#/">The Patio Live</a>
+<a href="https://patio-fsp.herokuapp.com">Patio Live</a>
 
 * <a href="https://github.com/ErikElliott-ynp/Facebook-Clone/wiki/MVP-List">MVP List</a>
 * <a href="https://github.com/ErikElliott-ynp/Facebook-Clone/wiki/Schema">Schema</a>
